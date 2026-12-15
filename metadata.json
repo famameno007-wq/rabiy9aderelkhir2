@@ -1,0 +1,6 @@
+{
+  "name": "TGZ – Tunisian Gen Z",
+  "description": "Your Voice. Your Identity. Your Secret. Privacy-first Tunisian anonymous social platform and interactive 24-governorate participation map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
